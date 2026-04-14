@@ -18,7 +18,7 @@ readme = "README.md"
 sha2 = { version = "0.10", default-features = false }
 
 # optional dependencies
-rand = { version = "0.8", optional = true }
+rand = { version = "0.9", optional = true }
 subtle = { version = ">=2, <2.5", optional = true, default-features = false }
 
 [features]
